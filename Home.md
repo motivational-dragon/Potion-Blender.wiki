@@ -12,7 +12,7 @@
 ***
 
 ## Want to add custom cauldron recipes?
-This page should cover most of your questions: [placeholder]()
+This [page](https://github.com/motivational-dragon/Potion-Blender/wiki/Recipes#creating-cauldron-recipes) should cover most of your questions
 
 ## Have any issues regarding the mod?
 Make sure to properly fill out your issue report on [Issues](https://github.com/motivational-dragon/Potion-Blender/issues/new)
