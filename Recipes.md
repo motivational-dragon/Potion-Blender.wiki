@@ -33,7 +33,7 @@ The first thing users need to do to create recipes is creating the basic datapac
 
 <details>
 
-<summary>Example 1</summary>
+<summary>Example 1 - Item</summary>
 
 ```JSON
 {
@@ -61,26 +61,32 @@ The first thing users need to do to create recipes is creating the basic datapac
 
 <details>
 
-<summary>Example 2</summary>
+<summary>Example 2 - Potion</summary>
+
+This is a recipe demonstrating how the default potion merging recipes are declared
 
 ```JSON
 {
   "type" : "potionblender:potion_blending",
   "brewingTime" : 140,
-  "usePotionMergingRules": false,
-
-  "color": 16711680,
-  "isOrdered": false,
+  "usePotionMergingRules": true,
+  "isOrdered": true,
   "ingredients": [
     {
-      "item": "minecraft:apple"
+      "item": "minecraft:potion"
     },
     {
-      "item": "minecraft:gold_nugget"
+      "item": "minecraft:potion"
+    },
+    {
+      "item": "minecraft:potion"
+    },
+    {
+      "item": "minecraft:dragon_breath"
     }
   ],
   "output" : {
-    "item" : "minecraft:golden_apple",
+    "item" : "minecraft:lingering_potion",
     "count" : 1
   }
 }
@@ -90,12 +96,12 @@ The first thing users need to do to create recipes is creating the basic datapac
 
 <div align="center">
 
-| Argument | Info |
-|----------|------|
-|``brewingTime``| Recipe brewing time, measured in ticks, between 0 - Integer.MAX_VALUE |
-|``usePotionMergingRules``| Whether to merge Potion Effects in one single potion (True/False) |
-|``color``| Color that should be displayed on the cauldron texture, uses HEX value |
-|```isOrdered``| Whether the order of items inserted by the player matter on the recipe |
-|``ingredients``| An array containing the ingredients, max limit is currently arbitrary at 8 |
+| Argument | Required | Info |
+|----------|------|-------|
+|``brewingTime``|✔️| Recipe brewing time, measured in ticks. |
+|``usePotionMergingRules``| ✔️| Whether to merge Potion Effects in one single potion (True/False). Require the output item to be a potion |
+|``color``|✔️| Color that should be displayed on the cauldron texture, uses HEX value |
+|``isOrdered``|❌| Whether the order of items inserted by the player matter on the recipe |
+|``ingredients``|✔️| An array containing the ingredients, max limit is currently arbitrary at 4. You can edit this trough the configuration, but any value higher than 5 is not recommended because it will cause the JEI GUI to look weird |
 
 </div>
