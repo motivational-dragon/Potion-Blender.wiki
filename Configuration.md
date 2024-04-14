@@ -1,7 +1,7 @@
 Updating the config on an existing world should be avoided, as it cause desync with existing cauldron. Howether in practice replacing the cauldron seams to fix the issues.
 
 # Since version 3.0.0
-3.0.0 deprecated a lot of hardcoded value and introduced a recipe type for cauldron.
+3.0.0 removed a lot of hardcoded value and introduced a recipe type for cauldron.
 
 The config is in .minecraft/config/potionblender/potion_blender_config.json
 ```
