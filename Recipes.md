@@ -102,6 +102,6 @@ This is a recipe demonstrating how the default potion merging recipes are declar
 |``usePotionMergingRules``| ✔️| Whether to merge Potion Effects in one single potion (True/False). Require the output item to be a potion |
 |``color``|✔️| Color that should be displayed on the cauldron texture, uses HEX value |
 |``isOrdered``|❌| Whether the order of items inserted by the player matter on the recipe |
-|``ingredients``|✔️| An array containing the ingredients, max limit is currently arbitrary at 4. You can edit this trough the configuration, but any value higher than 5 is not recommended because it will cause the JEI GUI to look weird |
+|``ingredients``|✔️| An array containing the ingredients, max limit is currently arbitrary at 4. You can edit this trough the [configuration](https://github.com/motivational-dragon/Potion-Blender/wiki/Configuration), but any value higher than 5 is not recommended because it will cause the JEI GUI to look weird |
 
 </div>
