@@ -21,10 +21,6 @@ Make sure to properly fill out your issue report on [Issues](https://github.com/
 
 ### Roadmap
 
-*Last updated 8/04/2024*
-
-- Recipe datatype to enable full configuration of the cauldron recipe (and even add recipes) - Testing in progress
-- JEI integration - Testing in progress
-- A wiki to explain the configuration and the mod usage (combining potions is like cooking really, you throw things into a pot and sometime it's good) (WIP)
+*Last updated 14/04/2024*
 - Update to forge or neoforge 1.20.2
 - Update to forge or neoorge 1.20.4
