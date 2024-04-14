@@ -6,7 +6,7 @@ Updating the config on an existing world should be avoided, as it cause desync w
 The config is in .minecraft/config/potionblender/potion_blender_config.json
 ```
     configVersion: DO NOT TOUCH. This value is managed by the mod
-    cauldron_inventory_size: How many items you can put in the cauldron. Value higher than 5 break JEI GUI but will work nevertheless.
+    cauldron_inventory_size: How many items you can put in the cauldron (4 by default). Value higher than 5 break JEI GUI but will work nevertheless.
 ```
 Adding recipe is accomplished with data pack (see [recipe](https://github.com/motivational-dragon/Potion-Blender/wiki/Recipes))
 
