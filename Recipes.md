@@ -12,6 +12,7 @@ The first thing users need to do to create recipes is creating the basic datapac
 | 1.18.2       | 8             |
 | 1.19.2       | 9             |
 | 1.20.1       | 15            |
+| 1.20.2       | 18            |
 
 </div>
 
